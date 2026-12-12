@@ -1,4 +1,4 @@
-# 🎮 Game Jam – Kuwait University
+# 🎮 Game Development – Kuwait University
 
 A 3D third-person collectible game I made during the **Game Jam at Kuwait University**.
 
